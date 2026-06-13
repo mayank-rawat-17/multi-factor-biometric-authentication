@@ -1,0 +1,11 @@
+customtkinter
+opencv-python
+mediapipe
+librosa
+numpy
+pillow
+bcrypt
+cryptography
+reportlab
+sounddevice
+soundfile 
